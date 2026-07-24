@@ -12,7 +12,7 @@
   "dependencies": {
     "@supernovaio/export-helpers": "1.0.33",
     "@supernovaio/sdk-exporters": "2.3.3",
-    "svgo": "4.0.1"
+    "svgo": "4.0.2"
   },
   "devDependencies": {
     "@types/node": "^20.8.9",
